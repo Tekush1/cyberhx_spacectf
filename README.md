@@ -56,15 +56,15 @@ Run, jump, power up your blaster and take down the Alien King.
 ## 🚀 Run locally
 
 ```bash
-git clone https://github.com/tekush1/moon-quest.git
-cd moon-quest
+git clone https://github.com/Tekush1/cyberhx_spacectf.git
+cd cyberhx_spacectf
 ```
 
 Then open `index.html` in your browser. That's it.
 
 ## ☁️ Deploy your own
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/tekush1/moon-quest)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Tekush1/cyberhx_spacectf)
 
 It is a static site, so GitHub Pages and Netlify work too.
 
