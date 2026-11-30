@@ -53,6 +53,10 @@ Run, jump, power up your blaster and take down the Alien King.
 - Collect 50 coins for an extra life.
 - You must defeat the Alien King before the rocket will take off.
 
+## 🌐 Live demo
+
+Play it right in your browser: https://cyberhx-spacectf.vercel.app
+
 ## 🚀 Run locally
 
 ```bash
